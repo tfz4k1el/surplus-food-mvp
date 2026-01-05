@@ -23,7 +23,7 @@ export default function MapInner({ stores }: { stores: any[] }) {
 
   return (
     // Explicit height is CRITICAL for Playwright detection
-    <div className="h-[500px] w-full relative z-0">
+    <div className="h-[500px] w-full relative">
       <MapContainer
         center={[51.505, -0.09]}
         zoom={13}
